@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#eaf8fc">
-  <meta name="description" content="Store, des parfums bleus et frais inspirés par la plage, le citron, la cannelle et la cardamome.">
-  <title>Store — L'été au bord de l'eau</title>
+  <meta name="theme-color" content="#f5fbfd">
+  <meta name="description" content="MAREA — parfums de bord de mer aux notes de citron, menthe fraîche et cannelle, dans des flacons turquoise et transparents.">
+  <title>MAREA — Parfums d'un bleu infini</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --ink: #143b55;
-      --blue: #a9e8f4;
-      --blue-deep: #44bfd8;
-      --blue-light: #eaf8fc;
-      --cream: #f7fcfe;
-      --muted: #648092;
+      --ink: #102f46;
+      --blue: #bcecf3;
+      --blue-deep: #31b6ce;
+      --blue-light: #eff9fb;
+      --cream: #fff;
+      --muted: #668092;
       --serif: "Playfair Display", Georgia, serif;
       --sans: "DM Sans", Arial, sans-serif;
     }
@@ -34,10 +34,10 @@
 
     .announcement {
       padding: 10px 20px;
-      color: var(--ink);
-      background: var(--blue);
+      color: #fff;
+      background: var(--ink);
       text-align: center;
-      font-size: 12px;
+      font-size: 10px;
       font-weight: 700;
       letter-spacing: .08em;
     }
@@ -50,15 +50,15 @@
       justify-content: space-between;
       max-width: 1240px;
       margin: auto;
-      padding: 22px 40px;
+      padding: 24px 40px;
     }
     .logo {
       font-family: var(--serif);
-      font-size: 29px;
+      font-size: 27px;
       font-weight: 700;
       letter-spacing: -.06em;
     }
-    .logo span { color: #1689a2; }
+    .logo span { color: #20a9c2; }
     .nav { display: flex; gap: 34px; color: #426579; font-size: 13px; font-weight: 600; }
     .nav a:hover, .footer a:hover { color: #058da9; }
     .header-link { font-size: 13px; font-weight: 700; }
@@ -70,7 +70,7 @@
       min-height: 570px;
       grid-template-columns: 1fr 1fr;
       overflow: hidden;
-      background: #d8f6fa;
+      background: #eff9fb;
     }
     .hero-copy {
       position: relative;
@@ -131,14 +131,21 @@
       position: relative;
       min-height: 570px;
       background:
-        linear-gradient(90deg, rgba(216,246,250,.25), transparent 35%),
+        linear-gradient(90deg, rgba(239,249,251,.16), transparent 35%),
         url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=85") center 48% / cover;
+    }
+    .hero-image::before, .story-image::after {
+      position: absolute;
+      inset: 0;
+      content: "";
+      background: rgba(31, 166, 194, .72);
+      mix-blend-mode: color;
     }
     .hero-image::after {
       position: absolute;
       inset: 0;
       content: "";
-      background: linear-gradient(0deg, rgba(20,59,85,.12), transparent 45%);
+      background: linear-gradient(0deg, rgba(16,47,70,.15), transparent 45%);
     }
     .floating-card {
       position: absolute;
@@ -149,8 +156,8 @@
       align-items: center;
       gap: 14px;
       padding: 11px 17px 11px 11px;
-      border: 1px solid rgba(255,255,255,.6);
-      background: rgba(255,255,255,.88);
+      border: 1px solid rgba(255,255,255,.7);
+      background: rgba(255,255,255,.92);
       box-shadow: 0 10px 35px rgba(20,59,85,.12);
       backdrop-filter: blur(8px);
     }
@@ -161,7 +168,7 @@
       place-items: center;
       border-radius: 9px 9px 12px 12px;
       color: white;
-      background: linear-gradient(145deg, #a9e8f4, #44bfd8);
+      background: linear-gradient(145deg, #bcecf3, #31b6ce);
       font-size: 18px;
     }
     .floating-card small { display: block; margin-bottom: 4px; color: var(--muted); font-size: 9px; letter-spacing: .12em; text-transform: uppercase; }
@@ -175,7 +182,7 @@
       max-width: 1120px;
       margin: 0 auto;
       padding: 26px 30px;
-      border-bottom: 1px solid #e8eee9;
+      border-bottom: 1px solid #e9f1f4;
     }
     .benefit { display: flex; align-items: center; justify-content: center; gap: 11px; color: #597687; font-size: 11px; }
     .benefit b { color: var(--ink); font-size: 12px; }
@@ -198,12 +205,12 @@
       margin: 42px auto 0;
       text-align: left;
     }
-    .product-image { position: relative; display: grid; height: 280px; place-items: center; overflow: hidden; }
-    .product-image img { width: 100%; height: 100%; object-fit: cover; transition: transform .45s; }
-    .product:hover .product-image img { transform: scale(1.05); }
+    .product-image { position: relative; display: grid; height: 310px; place-items: center; overflow: hidden; }
+    .product-image svg { width: 100%; height: 100%; transition: transform .45s; }
+    .product:hover .product-image svg { transform: scale(1.04); }
     .product:nth-child(1) .product-image { background: #e4f7f8; }
     .product:nth-child(2) .product-image { background: #d7f0fa; }
-    .product:nth-child(3) .product-image { background: #e9efff; }
+    .product:nth-child(3) .product-image { background: #eaf7fa; }
     .tag { position: absolute; top: 14px; left: 14px; padding: 7px 10px; background: white; font-size: 9px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; }
     .product-info { display: flex; align-items: flex-start; justify-content: space-between; padding: 16px 2px 0; }
     .product-info h3 { margin: 0 0 6px; font-family: var(--serif); font-size: 20px; font-weight: 600; }
@@ -217,9 +224,9 @@
       display: grid;
       grid-template-columns: 1fr 1fr;
       min-height: 390px;
-      background: #e8f7f6;
+      background: #f1f9fb;
     }
-    .story-image { min-height: 390px; background: url("https://images.unsplash.com/photo-1473116763249-2ffaa01cf1b7?auto=format&fit=crop&w=1200&q=85") center 53% / cover; }
+    .story-image { position: relative; min-height: 390px; background: url("https://images.unsplash.com/photo-1473116763249-2ffaa01cf1b7?auto=format&fit=crop&w=1200&q=85") center 53% / cover; }
     .story-copy { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 55px clamp(35px, 8vw, 115px); }
     .story h2 { max-width: 440px; font-size: clamp(36px, 4vw, 48px); }
     .story-copy p { max-width: 410px; margin: 4px 0 0; color: #587688; font-size: 13px; line-height: 1.9; }
@@ -263,14 +270,14 @@
   </style>
 </head>
 <body>
-  <div class="announcement">🌊 L'ÉTÉ AU BORD DE L'EAU <span>— Livraison offerte dès 60€</span></div>
+  <div class="announcement">LIVRAISON OFFERTE DÈS 60€ <span>— L'évasion commence ici</span></div>
 
   <header class="header">
-    <a class="logo" href="#" aria-label="Store, accueil">Store<span>.</span></a>
+    <a class="logo" href="#" aria-label="MAREA, accueil">MAREA<span>.</span></a>
     <nav class="nav" aria-label="Navigation principale">
       <a href="#collection">Nos parfums</a>
       <a href="#histoire">Notre histoire</a>
-      <a href="#newsletter">Le journal d'été</a>
+      <a href="#newsletter">Le journal MAREA</a>
     </nav>
     <a class="header-link" href="#collection">Mon panier <span>0</span></a>
   </header>
@@ -278,64 +285,108 @@
   <main>
     <section class="hero">
       <div class="hero-copy">
-        <div class="eyebrow"><span class="blue-dot"></span> Échappée belle, collection été</div>
-        <h1>Le bleu vous va <em>si bien.</em></h1>
-        <p>Un souffle d'air marin, le sable frais sous les pieds. Découvrez des parfums de plage au citron vif, à la cannelle douce et à la cardamome.</p>
+        <div class="eyebrow"><span class="blue-dot"></span> Collection parfumée · côte méditerranéenne</div>
+        <h1>L'horizon bleu, <em>en parfum.</em></h1>
+        <p>La fraîcheur du citron et de la menthe, la chaleur subtile de la cannelle. Des sillages lumineux inspirés par la mer, dans des flacons turquoise et transparents.</p>
         <a class="button" href="#collection">TROUVER MON PARFUM <span class="arrow">→</span></a>
-        <div class="hero-note"><span class="stars">★★★★★</span> <strong>4,9/5</strong> par plus de 2 000 nez heureux</div>
+        <div class="hero-note"><span class="stars">✦</span> <strong>Trois sillages singuliers</strong> · une même envie de mer</div>
       </div>
-      <div class="hero-image" role="img" aria-label="Plage turquoise et sable blanc en été">
+      <div class="hero-image" role="img" aria-label="Plage méditerranéenne et mer turquoise">
         <div class="floating-card">
           <div class="mini-bottle">✦</div>
-          <div><small>Le chouchou de l'été</small><strong>Brise Salée</strong></div>
+          <div><small>La signature MAREA</small><strong>Brise Salée</strong></div>
           <span class="price">49€</span>
         </div>
       </div>
     </section>
 
-    <section class="benefits" aria-label="Les engagements Store">
-      <div class="benefit"><span class="benefit-icon">🌊</span><span><b>Naturellement frais</b><br>Des ingrédients soigneusement choisis</span></div>
-      <div class="benefit"><span class="benefit-icon">💧</span><span><b>Fabriqué en Provence</b><br>La mer dans chaque flacon</span></div>
-      <div class="benefit"><span class="benefit-icon">💧</span><span><b>Plus doux pour demain</b><br>Flacons recyclables et rechargeables</span></div>
+    <section class="benefits" aria-label="L'univers MAREA">
+      <div class="benefit"><span class="benefit-icon">✳</span><span><b>Citron & menthe</b><br>Une fraîcheur nette et vivifiante</span></div>
+      <div class="benefit"><span class="benefit-icon">〰</span><span><b>Cannelle délicate</b><br>Une chaleur douce, jamais sucrée</span></div>
+      <div class="benefit"><span class="benefit-icon">◌</span><span><b>Inspiré par la mer</b><br>Des parfums aux nuances d'azur</span></div>
     </section>
 
     <section class="collection" id="collection">
-      <div class="eyebrow"><span class="blue-dot"></span> Les favoris de saison</div>
-      <h2>Un parfum de vacances</h2>
-      <p class="section-intro">Citron frais, cannelle douce et cardamome : trois escales parfumées au bord de l'eau.<br>Laquelle sera la vôtre ?</p>
+      <div class="eyebrow"><span class="blue-dot"></span> La collection MAREA</div>
+      <h2>Trois façons de voir le bleu</h2>
+      <p class="section-intro">Citron, menthe fraîche et cannelle se répondent dans trois compositions pensées comme une échappée en bord de mer.</p>
       <div class="products">
         <article class="product">
           <div class="product-image">
-            <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=900&q=85" alt="Flacon de parfum Brise Salée" loading="lazy">
+            <svg viewBox="0 0 360 310" role="img" aria-label="Flacon de parfum turquoise Brise Salée" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="glass-a" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fff" stop-opacity=".96"/><stop offset=".48" stop-color="#c5f1f5" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity=".88"/></linearGradient>
+                <linearGradient id="water-a" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#67d5e0"/><stop offset="1" stop-color="#19a5c1"/></linearGradient>
+                <linearGradient id="cap-a" x1="0" x2="1"><stop stop-color="#183f57"/><stop offset=".5" stop-color="#306a82"/><stop offset="1" stop-color="#16394f"/></linearGradient>
+              </defs>
+              <circle cx="180" cy="147" r="115" fill="#d9f3f6"/><path d="M37 225c53-24 98-18 143-2s92 17 143-8v95H37z" fill="#c6edf2"/>
+              <ellipse cx="180" cy="274" rx="76" ry="12" fill="#93cbd5" opacity=".34"/>
+              <rect x="162" y="52" width="36" height="27" rx="4" fill="url(#cap-a)"/><rect x="169" y="44" width="22" height="10" rx="3" fill="#214d65"/>
+              <path d="M143 78h74v23c0 10 24 20 24 42v92c0 13-10 23-23 23h-76c-13 0-23-10-23-23v-92c0-22 24-32 24-42z" fill="url(#glass-a)" stroke="#fff" stroke-width="3"/>
+              <path d="M124 167h112v68c0 10-8 18-18 18h-76c-10 0-18-8-18-18z" fill="url(#water-a)" opacity=".86"/>
+              <path d="M136 94h8v124h-8z" fill="#fff" opacity=".55"/>
+              <rect x="133" y="169" width="94" height="54" rx="2" fill="#faffff" opacity=".95"/>
+              <text x="180" y="190" text-anchor="middle" fill="#143d55" font-family="Georgia,serif" font-size="12" letter-spacing="2">MAREA</text><text x="180" y="207" text-anchor="middle" fill="#258da2" font-family="Arial,sans-serif" font-size="7" letter-spacing="1.5">BRISE SALÉE</text>
+              <path d="M270 151c12-19 25-18 31-4-10 16-22 20-31 4zm-8 11c-2-20 8-27 21-20-2 17-11 24-21 20zm-3-7c-19-9-18-22-4-29 16 10 20 22 4 29z" fill="#54b8aa" opacity=".7"/>
+            </svg>
             <span class="tag">Best-seller</span>
           </div>
           <div class="product-info">
-            <div><h3>Brise Salée</h3><p>Citron · cannelle · cardamome</p><div class="product-rating">★★★★★ <span>(128 avis)</span></div></div>
+            <div><h3>Brise Salée</h3><p>Citron · menthe · accord marin</p><div class="product-rating">EAU DE PARFUM <span>50 ml</span></div></div>
             <span class="product-price">49€</span>
           </div>
         </article>
         <article class="product">
           <div class="product-image">
-            <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&fit=crop&w=900&q=85" alt="Flacon de parfum Citron des Vagues" loading="lazy">
+            <svg viewBox="0 0 360 310" role="img" aria-label="Flacon de parfum transparent Écume Claire" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="glass-b" x1="0" x2="1"><stop stop-color="#fff" stop-opacity=".98"/><stop offset=".5" stop-color="#d9f3f5" stop-opacity=".58"/><stop offset="1" stop-color="#fff" stop-opacity=".94"/></linearGradient>
+                <linearGradient id="cap-b" x1="0" x2="1"><stop stop-color="#19445c"/><stop offset=".5" stop-color="#39728a"/><stop offset="1" stop-color="#19445c"/></linearGradient>
+              </defs>
+              <circle cx="180" cy="147" r="115" fill="#e5f5f7"/><path d="M37 225c53-24 98-18 143-2s92 17 143-8v95H37z" fill="#d4edf1"/>
+              <ellipse cx="180" cy="274" rx="76" ry="12" fill="#91bdc9" opacity=".3"/>
+              <rect x="162" y="52" width="36" height="27" rx="4" fill="url(#cap-b)"/><rect x="169" y="44" width="22" height="10" rx="3" fill="#214d65"/>
+              <path d="M143 78h74v23c0 10 24 20 24 42v92c0 13-10 23-23 23h-76c-13 0-23-10-23-23v-92c0-22 24-32 24-42z" fill="url(#glass-b)" stroke="#fff" stroke-width="3"/>
+              <path d="M124 171h112v64c0 10-8 18-18 18h-76c-10 0-18-8-18-18z" fill="#e5f8f8" opacity=".72"/>
+              <path d="M136 94h8v124h-8z" fill="#fff" opacity=".76"/>
+              <rect x="133" y="169" width="94" height="54" rx="2" fill="#fbffff" opacity=".96"/>
+              <text x="180" y="190" text-anchor="middle" fill="#143d55" font-family="Georgia,serif" font-size="12" letter-spacing="2">MAREA</text><text x="180" y="207" text-anchor="middle" fill="#258da2" font-family="Arial,sans-serif" font-size="7" letter-spacing="1.5">ÉCUME CLAIRE</text>
+              <path d="M270 151c12-19 25-18 31-4-10 16-22 20-31 4zm-8 11c-2-20 8-27 21-20-2 17-11 24-21 20zm-3-7c-19-9-18-22-4-29 16 10 20 22 4 29z" fill="#58b9aa" opacity=".62"/>
+            </svg>
             <span class="tag">Nouveau</span>
           </div>
           <div class="product-info">
-            <div><h3>Citron des Vagues</h3><p>Citron de Sicile · néroli · brise marine</p><div class="product-rating">★★★★★ <span>(86 avis)</span></div></div>
+            <div><h3>Écume Claire</h3><p>Citron vert · menthe · cannelle douce</p><div class="product-rating">EAU DE PARFUM <span>50 ml</span></div></div>
             <span class="product-price">45€</span>
           </div>
         </article>
         <article class="product">
           <div class="product-image">
-            <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=900&q=85" alt="Flacon de parfum Cardamome Bleue" loading="lazy">
+            <svg viewBox="0 0 360 310" role="img" aria-label="Flacon de parfum turquoise Cannelle Marine" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="glass-c" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fff" stop-opacity=".96"/><stop offset=".48" stop-color="#c5f1f5" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity=".88"/></linearGradient>
+                <linearGradient id="water-c" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#72d8df"/><stop offset="1" stop-color="#218dab"/></linearGradient>
+                <linearGradient id="cap-c" x1="0" x2="1"><stop stop-color="#183f57"/><stop offset=".5" stop-color="#306a82"/><stop offset="1" stop-color="#16394f"/></linearGradient>
+              </defs>
+              <circle cx="180" cy="147" r="115" fill="#dceff6"/><path d="M37 225c53-24 98-18 143-2s92 17 143-8v95H37z" fill="#c8e8f1"/>
+              <ellipse cx="180" cy="274" rx="76" ry="12" fill="#93cbd5" opacity=".34"/>
+              <rect x="162" y="52" width="36" height="27" rx="4" fill="url(#cap-c)"/><rect x="169" y="44" width="22" height="10" rx="3" fill="#214d65"/>
+              <path d="M143 78h74v23c0 10 24 20 24 42v92c0 13-10 23-23 23h-76c-13 0-23-10-23-23v-92c0-22 24-32 24-42z" fill="url(#glass-c)" stroke="#fff" stroke-width="3"/>
+              <path d="M124 159h112v76c0 10-8 18-18 18h-76c-10 0-18-8-18-18z" fill="url(#water-c)" opacity=".87"/>
+              <path d="M136 94h8v124h-8z" fill="#fff" opacity=".55"/>
+              <rect x="133" y="169" width="94" height="54" rx="2" fill="#faffff" opacity=".95"/>
+              <text x="180" y="190" text-anchor="middle" fill="#143d55" font-family="Georgia,serif" font-size="12" letter-spacing="2">MAREA</text><text x="180" y="207" text-anchor="middle" fill="#258da2" font-family="Arial,sans-serif" font-size="7" letter-spacing="1.5">CANNELLE MARINE</text>
+              <path d="M270 151c12-19 25-18 31-4-10 16-22 20-31 4zm-8 11c-2-20 8-27 21-20-2 17-11 24-21 20zm-3-7c-19-9-18-22-4-29 16 10 20 22 4 29z" fill="#54b8aa" opacity=".7"/>
+            </svg>
             <span class="tag">Coup de cœur</span>
           </div>
           <div class="product-info">
-            <div><h3>Cardamome Bleue</h3><p>Cardamome · cannelle · musc marin</p><div class="product-rating">★★★★★ <span>(94 avis)</span></div></div>
+            <div><h3>Cannelle Marine</h3><p>Cannelle · citron · menthe fraîche</p><div class="product-rating">EAU DE PARFUM <span>50 ml</span></div></div>
             <span class="product-price">52€</span>
           </div>
         </article>
       </div>
-      <a class="text-link" href="#newsletter">Voir toute la collection&nbsp; →</a>
+      <a class="text-link" href="#newsletter">Recevoir le journal MAREA&nbsp; →</a>
     </section>
 
     <section class="story" id="histoire">
@@ -343,14 +394,14 @@
       <div class="story-copy">
         <div class="eyebrow"><span class="blue-dot"></span> Nés au bord de la mer</div>
         <h2>La Méditerranée, dans un flacon.</h2>
-        <p>Store, c'est le souvenir d'une journée au bord de la mer : la peau salée, le citron frais et les épices délicates de cannelle et de cardamome. Des parfums imaginés dans le Sud pour vous accompagner partout.</p>
-        <a class="button" href="#newsletter">DÉCOUVRIR STORE <span class="arrow">→</span></a>
+        <p>MAREA capture le souvenir d'une journée en bord de mer : l'air salin, le citron fraîchement zesté, la menthe froissée entre les doigts et une pointe de cannelle. Trois parfums pour retrouver le bleu, où que vous soyez.</p>
+        <a class="button" href="#collection">DÉCOUVRIR MAREA <span class="arrow">→</span></a>
       </div>
     </section>
 
     <section class="newsletter" id="newsletter">
-      <h2>Un peu d'air marin dans votre boîte mail.</h2>
-      <p>Nos nouvelles, des idées parfumées et 10% sur votre première commande.</p>
+      <h2>Une brise marine, de temps en temps.</h2>
+      <p>Découvrez nos nouvelles créations et recevez 10% sur votre première commande.</p>
       <form class="signup" id="signup-form">
         <input id="email" type="email" placeholder="Votre adresse e-mail" aria-label="Votre adresse e-mail" required>
         <button type="submit">JE M'INSCRIS</button>
@@ -360,8 +411,8 @@
   </main>
 
   <footer class="footer">
-    <a class="logo" href="#" aria-label="Store, accueil">Store<span>.</span></a>
-    <span>© 2026 Store Parfums — Inspiré par la mer en Provence</span>
+    <a class="logo" href="#" aria-label="MAREA, accueil">MAREA<span>.</span></a>
+    <span>© 2026 MAREA Parfums — Inspiré par la Méditerranée</span>
     <nav aria-label="Liens de pied de page"><a href="#histoire">À propos</a><a href="#collection">Contact</a><a href="#newsletter">Instagram</a></nav>
   </footer>
 

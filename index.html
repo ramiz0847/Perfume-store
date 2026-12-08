@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#fffdf5">
-  <meta name="description" content="Soléa, des parfums frais et solaires inspirés par l'été, la mer et les vacances.">
-  <title>Soléa — L'été dans l'air</title>
+  <meta name="theme-color" content="#eaf8fc">
+  <meta name="description" content="Store, des parfums bleus et frais inspirés par la plage, le citron, la cannelle et la cardamome.">
+  <title>Store — L'été au bord de l'eau</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
@@ -14,8 +14,8 @@
       --ink: #143b55;
       --blue: #a9e8f4;
       --blue-deep: #44bfd8;
-      --yellow: #ffd84d;
-      --cream: #fffdf5;
+      --blue-light: #eaf8fc;
+      --cream: #f7fcfe;
       --muted: #648092;
       --serif: "Playfair Display", Georgia, serif;
       --sans: "DM Sans", Arial, sans-serif;
@@ -35,7 +35,7 @@
     .announcement {
       padding: 10px 20px;
       color: var(--ink);
-      background: var(--yellow);
+      background: var(--blue);
       text-align: center;
       font-size: 12px;
       font-weight: 700;
@@ -58,11 +58,11 @@
       font-weight: 700;
       letter-spacing: -.06em;
     }
-    .logo span { color: #e9af11; }
+    .logo span { color: #1689a2; }
     .nav { display: flex; gap: 34px; color: #426579; font-size: 13px; font-weight: 600; }
     .nav a:hover, .footer a:hover { color: #058da9; }
     .header-link { font-size: 13px; font-weight: 700; }
-    .header-link span { display: inline-grid; width: 25px; height: 25px; place-items: center; margin-left: 7px; border-radius: 50%; background: var(--yellow); }
+    .header-link span { display: inline-grid; width: 25px; height: 25px; place-items: center; margin-left: 7px; border-radius: 50%; background: var(--blue); }
 
     .hero {
       position: relative;
@@ -92,7 +92,7 @@
       letter-spacing: .16em;
       text-transform: uppercase;
     }
-    .sun { width: 9px; height: 9px; border-radius: 50%; background: #ffc629; box-shadow: 0 0 0 5px #ffe99e; }
+    .blue-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--blue-deep); box-shadow: 0 0 0 5px #c9eff6; }
     h1 {
       max-width: 570px;
       margin: 24px 0 18px;
@@ -126,7 +126,7 @@
     .button .arrow { font-size: 18px; font-weight: 400; }
     .hero-note { display: flex; align-items: center; gap: 10px; margin-top: 26px; color: #57778a; font-size: 11px; }
     .hero-note strong { color: var(--ink); }
-    .hero-note .stars { color: #e4a500; letter-spacing: 2px; }
+    .hero-note .stars { color: #1689a2; letter-spacing: 2px; }
     .hero-image {
       position: relative;
       min-height: 570px;
@@ -161,7 +161,7 @@
       place-items: center;
       border-radius: 9px 9px 12px 12px;
       color: white;
-      background: linear-gradient(145deg, #f8d45c, #eab330);
+      background: linear-gradient(145deg, #a9e8f4, #44bfd8);
       font-size: 18px;
     }
     .floating-card small { display: block; margin-bottom: 4px; color: var(--muted); font-size: 9px; letter-spacing: .12em; text-transform: uppercase; }
@@ -202,14 +202,14 @@
     .product-image img { width: 100%; height: 100%; object-fit: cover; transition: transform .45s; }
     .product:hover .product-image img { transform: scale(1.05); }
     .product:nth-child(1) .product-image { background: #e4f7f8; }
-    .product:nth-child(2) .product-image { background: #fff0bd; }
+    .product:nth-child(2) .product-image { background: #d7f0fa; }
     .product:nth-child(3) .product-image { background: #e9efff; }
     .tag { position: absolute; top: 14px; left: 14px; padding: 7px 10px; background: white; font-size: 9px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; }
     .product-info { display: flex; align-items: flex-start; justify-content: space-between; padding: 16px 2px 0; }
     .product-info h3 { margin: 0 0 6px; font-family: var(--serif); font-size: 20px; font-weight: 600; }
     .product-info p { margin: 0; color: var(--muted); font-size: 11px; }
     .product-price { padding-top: 4px; font-size: 13px; font-weight: 700; }
-    .product-rating { margin-top: 10px; color: #d49b08; font-size: 10px; letter-spacing: 1px; }
+    .product-rating { margin-top: 10px; color: #1689a2; font-size: 10px; letter-spacing: 1px; }
     .product-rating span { margin-left: 5px; color: #718999; letter-spacing: 0; }
     .text-link { display: inline-block; margin-top: 36px; border-bottom: 1px solid #149fba; color: #087c99; font-size: 12px; font-weight: 700; padding-bottom: 5px; }
 
@@ -225,7 +225,7 @@
     .story-copy p { max-width: 410px; margin: 4px 0 0; color: #587688; font-size: 13px; line-height: 1.9; }
     .story .button { margin-top: 23px; }
 
-    .newsletter { padding: 72px 24px; background: var(--yellow); text-align: center; }
+    .newsletter { padding: 72px 24px; background: var(--blue-light); text-align: center; }
     .newsletter h2 { margin: 0 0 9px; font-family: var(--serif); font-size: 36px; font-weight: 500; }
     .newsletter p { margin: 0; color: #536979; font-size: 12px; }
     .signup { display: flex; max-width: 410px; margin: 24px auto 0; }
@@ -263,10 +263,10 @@
   </style>
 </head>
 <body>
-  <div class="announcement">☀️ L'ÉTÉ EST LÀ <span>— Livraison offerte dès 60€</span></div>
+  <div class="announcement">🌊 L'ÉTÉ AU BORD DE L'EAU <span>— Livraison offerte dès 60€</span></div>
 
   <header class="header">
-    <a class="logo" href="#" aria-label="Soléa, accueil">soléa<span>.</span></a>
+    <a class="logo" href="#" aria-label="Store, accueil">Store<span>.</span></a>
     <nav class="nav" aria-label="Navigation principale">
       <a href="#collection">Nos parfums</a>
       <a href="#histoire">Notre histoire</a>
@@ -278,9 +278,9 @@
   <main>
     <section class="hero">
       <div class="hero-copy">
-        <div class="eyebrow"><span class="sun"></span> Échappée belle, collection été</div>
-        <h1>L'été vous va <em>si bien.</em></h1>
-        <p>Un souffle d'air marin, la chaleur du soleil sur la peau. Découvrez des parfums lumineux qui sentent bon les vacances.</p>
+        <div class="eyebrow"><span class="blue-dot"></span> Échappée belle, collection été</div>
+        <h1>Le bleu vous va <em>si bien.</em></h1>
+        <p>Un souffle d'air marin, le sable frais sous les pieds. Découvrez des parfums de plage au citron vif, à la cannelle douce et à la cardamome.</p>
         <a class="button" href="#collection">TROUVER MON PARFUM <span class="arrow">→</span></a>
         <div class="hero-note"><span class="stars">★★★★★</span> <strong>4,9/5</strong> par plus de 2 000 nez heureux</div>
       </div>
@@ -293,16 +293,16 @@
       </div>
     </section>
 
-    <section class="benefits" aria-label="Les engagements Soléa">
-      <div class="benefit"><span class="benefit-icon">🌿</span><span><b>Naturellement frais</b><br>Des ingrédients soigneusement choisis</span></div>
-      <div class="benefit"><span class="benefit-icon">🌊</span><span><b>Fabriqué en Provence</b><br>Du soleil dans chaque flacon</span></div>
-      <div class="benefit"><span class="benefit-icon">♻️</span><span><b>Plus doux pour demain</b><br>Flacons recyclables et rechargeables</span></div>
+    <section class="benefits" aria-label="Les engagements Store">
+      <div class="benefit"><span class="benefit-icon">🌊</span><span><b>Naturellement frais</b><br>Des ingrédients soigneusement choisis</span></div>
+      <div class="benefit"><span class="benefit-icon">💧</span><span><b>Fabriqué en Provence</b><br>La mer dans chaque flacon</span></div>
+      <div class="benefit"><span class="benefit-icon">💧</span><span><b>Plus doux pour demain</b><br>Flacons recyclables et rechargeables</span></div>
     </section>
 
     <section class="collection" id="collection">
-      <div class="eyebrow"><span class="sun"></span> Les favoris de saison</div>
+      <div class="eyebrow"><span class="blue-dot"></span> Les favoris de saison</div>
       <h2>Un parfum de vacances</h2>
-      <p class="section-intro">Trois escales, trois façons de faire durer l'été.<br>Laquelle sera la vôtre ?</p>
+      <p class="section-intro">Citron frais, cannelle douce et cardamome : trois escales parfumées au bord de l'eau.<br>Laquelle sera la vôtre ?</p>
       <div class="products">
         <article class="product">
           <div class="product-image">
@@ -310,27 +310,27 @@
             <span class="tag">Best-seller</span>
           </div>
           <div class="product-info">
-            <div><h3>Brise Salée</h3><p>Bergamote · fleur de sel · musc</p><div class="product-rating">★★★★★ <span>(128 avis)</span></div></div>
+            <div><h3>Brise Salée</h3><p>Citron · cannelle · cardamome</p><div class="product-rating">★★★★★ <span>(128 avis)</span></div></div>
             <span class="product-price">49€</span>
           </div>
         </article>
         <article class="product">
           <div class="product-image">
-            <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&fit=crop&w=900&q=85" alt="Flacon de parfum Soleil Citron" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&fit=crop&w=900&q=85" alt="Flacon de parfum Citron des Vagues" loading="lazy">
             <span class="tag">Nouveau</span>
           </div>
           <div class="product-info">
-            <div><h3>Soleil Citron</h3><p>Citron de Sicile · néroli · petit grain</p><div class="product-rating">★★★★★ <span>(86 avis)</span></div></div>
+            <div><h3>Citron des Vagues</h3><p>Citron de Sicile · néroli · brise marine</p><div class="product-rating">★★★★★ <span>(86 avis)</span></div></div>
             <span class="product-price">45€</span>
           </div>
         </article>
         <article class="product">
           <div class="product-image">
-            <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=900&q=85" alt="Flacon de parfum Sieste Dorée" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=900&q=85" alt="Flacon de parfum Cardamome Bleue" loading="lazy">
             <span class="tag">Coup de cœur</span>
           </div>
           <div class="product-info">
-            <div><h3>Sieste Dorée</h3><p>Fleur de tiaré · vanille · coco</p><div class="product-rating">★★★★★ <span>(94 avis)</span></div></div>
+            <div><h3>Cardamome Bleue</h3><p>Cardamome · cannelle · musc marin</p><div class="product-rating">★★★★★ <span>(94 avis)</span></div></div>
             <span class="product-price">52€</span>
           </div>
         </article>
@@ -339,17 +339,17 @@
     </section>
 
     <section class="story" id="histoire">
-      <div class="story-image" role="img" aria-label="Côte méditerranéenne baignée de soleil"></div>
+      <div class="story-image" role="img" aria-label="Côte méditerranéenne et mer bleu clair"></div>
       <div class="story-copy">
-        <div class="eyebrow"><span class="sun"></span> Nés au bord de la mer</div>
+        <div class="eyebrow"><span class="blue-dot"></span> Nés au bord de la mer</div>
         <h2>La Méditerranée, dans un flacon.</h2>
-        <p>Soléa, c'est le souvenir d'une journée qui n'en finit pas : la peau salée, les agrumes frais et le soleil qui s'attarde. Des parfums imaginés dans le Sud pour vous accompagner partout.</p>
-        <a class="button" href="#newsletter">DÉCOUVRIR SOLÉA <span class="arrow">→</span></a>
+        <p>Store, c'est le souvenir d'une journée au bord de la mer : la peau salée, le citron frais et les épices délicates de cannelle et de cardamome. Des parfums imaginés dans le Sud pour vous accompagner partout.</p>
+        <a class="button" href="#newsletter">DÉCOUVRIR STORE <span class="arrow">→</span></a>
       </div>
     </section>
 
     <section class="newsletter" id="newsletter">
-      <h2>Un peu de soleil dans votre boîte mail.</h2>
+      <h2>Un peu d'air marin dans votre boîte mail.</h2>
       <p>Nos nouvelles, des idées parfumées et 10% sur votre première commande.</p>
       <form class="signup" id="signup-form">
         <input id="email" type="email" placeholder="Votre adresse e-mail" aria-label="Votre adresse e-mail" required>
@@ -360,8 +360,8 @@
   </main>
 
   <footer class="footer">
-    <a class="logo" href="#" aria-label="Soléa, accueil">soléa<span>.</span></a>
-    <span>© 2026 Soléa Parfums — Fait avec ☀️ en Provence</span>
+    <a class="logo" href="#" aria-label="Store, accueil">Store<span>.</span></a>
+    <span>© 2026 Store Parfums — Inspiré par la mer en Provence</span>
     <nav aria-label="Liens de pied de page"><a href="#histoire">À propos</a><a href="#collection">Contact</a><a href="#newsletter">Instagram</a></nav>
   </footer>
 
@@ -371,7 +371,7 @@
       const email = document.getElementById("email");
       const message = document.getElementById("signup-message");
       if (!email.reportValidity()) return;
-      message.textContent = "Merci, votre dose de soleil est en route ☀️";
+      message.textContent = "Merci, votre dose d'air marin est en route 🌊";
       email.value = "";
     });
   </script>

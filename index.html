@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#f5fbfd">
-  <meta name="description" content="MAREA — parfums de bord de mer aux notes de citron, menthe fraîche et cannelle, dans des flacons turquoise et transparents.">
+  <meta name="description" content="MAREA — parfums de bord de mer aux notes de citron, menthe fraîche et cannelle, dans des flacons aux nuances de bleu.">
   <title>MAREA — Parfums d'un bleu infini</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -206,18 +206,21 @@
       text-align: left;
     }
     .product-image { position: relative; display: grid; height: 310px; place-items: center; overflow: hidden; }
-    .product-image svg { width: 100%; height: 100%; transition: transform .45s; }
-    .product:hover .product-image svg { transform: scale(1.04); }
+    .product-image img { position: relative; z-index: 0; width: 100%; height: 100%; object-fit: contain; transition: transform .45s; }
+    .product-image::after { position: absolute; z-index: 0; inset: 0; content: ""; background: rgba(31,166,194,.72); mix-blend-mode: color; pointer-events: none; }
+    .product:hover .product-image img { transform: scale(1.04); }
     .product:nth-child(1) .product-image { background: #e4f7f8; }
     .product:nth-child(2) .product-image { background: #d7f0fa; }
     .product:nth-child(3) .product-image { background: #eaf7fa; }
-    .tag { position: absolute; top: 14px; left: 14px; padding: 7px 10px; background: white; font-size: 9px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; }
+    .tag { position: absolute; z-index: 1; top: 14px; left: 14px; padding: 7px 10px; background: white; font-size: 9px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; }
     .product-info { display: flex; align-items: flex-start; justify-content: space-between; padding: 16px 2px 0; }
     .product-info h3 { margin: 0 0 6px; font-family: var(--serif); font-size: 20px; font-weight: 600; }
     .product-info p { margin: 0; color: var(--muted); font-size: 11px; }
     .product-price { padding-top: 4px; font-size: 13px; font-weight: 700; }
     .product-rating { margin-top: 10px; color: #1689a2; font-size: 10px; letter-spacing: 1px; }
     .product-rating span { margin-left: 5px; color: #718999; letter-spacing: 0; }
+    .photo-credit { margin-top: 7px; color: #718999; font-size: 8px; }
+    .photo-credit a { text-decoration: underline; text-underline-offset: 2px; }
     .text-link { display: inline-block; margin-top: 36px; border-bottom: 1px solid #149fba; color: #087c99; font-size: 12px; font-weight: 700; padding-bottom: 5px; }
 
     .story {
@@ -313,75 +316,31 @@
       <div class="products">
         <article class="product">
           <div class="product-image">
-            <svg viewBox="0 0 360 310" role="img" aria-label="Flacon de parfum turquoise Brise Salée" xmlns="http://www.w3.org/2000/svg">
-              <defs>
-                <linearGradient id="glass-a" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fff" stop-opacity=".96"/><stop offset=".48" stop-color="#c5f1f5" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity=".88"/></linearGradient>
-                <linearGradient id="water-a" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#67d5e0"/><stop offset="1" stop-color="#19a5c1"/></linearGradient>
-                <linearGradient id="cap-a" x1="0" x2="1"><stop stop-color="#183f57"/><stop offset=".5" stop-color="#306a82"/><stop offset="1" stop-color="#16394f"/></linearGradient>
-              </defs>
-              <circle cx="180" cy="147" r="115" fill="#d9f3f6"/><path d="M37 225c53-24 98-18 143-2s92 17 143-8v95H37z" fill="#c6edf2"/>
-              <ellipse cx="180" cy="274" rx="76" ry="12" fill="#93cbd5" opacity=".34"/>
-              <rect x="162" y="52" width="36" height="27" rx="4" fill="url(#cap-a)"/><rect x="169" y="44" width="22" height="10" rx="3" fill="#214d65"/>
-              <path d="M143 78h74v23c0 10 24 20 24 42v92c0 13-10 23-23 23h-76c-13 0-23-10-23-23v-92c0-22 24-32 24-42z" fill="url(#glass-a)" stroke="#fff" stroke-width="3"/>
-              <path d="M124 167h112v68c0 10-8 18-18 18h-76c-10 0-18-8-18-18z" fill="url(#water-a)" opacity=".86"/>
-              <path d="M136 94h8v124h-8z" fill="#fff" opacity=".55"/>
-              <rect x="133" y="169" width="94" height="54" rx="2" fill="#faffff" opacity=".95"/>
-              <text x="180" y="190" text-anchor="middle" fill="#143d55" font-family="Georgia,serif" font-size="12" letter-spacing="2">MAREA</text><text x="180" y="207" text-anchor="middle" fill="#258da2" font-family="Arial,sans-serif" font-size="7" letter-spacing="1.5">BRISE SALÉE</text>
-              <path d="M270 151c12-19 25-18 31-4-10 16-22 20-31 4zm-8 11c-2-20 8-27 21-20-2 17-11 24-21 20zm-3-7c-19-9-18-22-4-29 16 10 20 22 4 29z" fill="#54b8aa" opacity=".7"/>
-            </svg>
+            <img src="images/brise-salee.jpg" alt="Flacon bleu turquoise Brise Salée" loading="lazy" decoding="async">
             <span class="tag">Best-seller</span>
           </div>
           <div class="product-info">
-            <div><h3>Brise Salée</h3><p>Citron · menthe · accord marin</p><div class="product-rating">EAU DE PARFUM <span>50 ml</span></div></div>
+            <div><h3>Brise Salée</h3><p>Citron · menthe · accord marin</p><div class="product-rating">EAU DE PARFUM <span>50 ml</span></div><div class="photo-credit">Photo : Anita Martinz · <a href="https://commons.wikimedia.org/wiki/File:Davidoff_Cool_Water_Women.jpg">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></div></div>
             <span class="product-price">49€</span>
           </div>
         </article>
         <article class="product">
           <div class="product-image">
-            <svg viewBox="0 0 360 310" role="img" aria-label="Flacon de parfum transparent Écume Claire" xmlns="http://www.w3.org/2000/svg">
-              <defs>
-                <linearGradient id="glass-b" x1="0" x2="1"><stop stop-color="#fff" stop-opacity=".98"/><stop offset=".5" stop-color="#d9f3f5" stop-opacity=".58"/><stop offset="1" stop-color="#fff" stop-opacity=".94"/></linearGradient>
-                <linearGradient id="cap-b" x1="0" x2="1"><stop stop-color="#19445c"/><stop offset=".5" stop-color="#39728a"/><stop offset="1" stop-color="#19445c"/></linearGradient>
-              </defs>
-              <circle cx="180" cy="147" r="115" fill="#e5f5f7"/><path d="M37 225c53-24 98-18 143-2s92 17 143-8v95H37z" fill="#d4edf1"/>
-              <ellipse cx="180" cy="274" rx="76" ry="12" fill="#91bdc9" opacity=".3"/>
-              <rect x="162" y="52" width="36" height="27" rx="4" fill="url(#cap-b)"/><rect x="169" y="44" width="22" height="10" rx="3" fill="#214d65"/>
-              <path d="M143 78h74v23c0 10 24 20 24 42v92c0 13-10 23-23 23h-76c-13 0-23-10-23-23v-92c0-22 24-32 24-42z" fill="url(#glass-b)" stroke="#fff" stroke-width="3"/>
-              <path d="M124 171h112v64c0 10-8 18-18 18h-76c-10 0-18-8-18-18z" fill="#e5f8f8" opacity=".72"/>
-              <path d="M136 94h8v124h-8z" fill="#fff" opacity=".76"/>
-              <rect x="133" y="169" width="94" height="54" rx="2" fill="#fbffff" opacity=".96"/>
-              <text x="180" y="190" text-anchor="middle" fill="#143d55" font-family="Georgia,serif" font-size="12" letter-spacing="2">MAREA</text><text x="180" y="207" text-anchor="middle" fill="#258da2" font-family="Arial,sans-serif" font-size="7" letter-spacing="1.5">ÉCUME CLAIRE</text>
-              <path d="M270 151c12-19 25-18 31-4-10 16-22 20-31 4zm-8 11c-2-20 8-27 21-20-2 17-11 24-21 20zm-3-7c-19-9-18-22-4-29 16 10 20 22 4 29z" fill="#58b9aa" opacity=".62"/>
-            </svg>
+            <img src="images/ecume-claire.jpg" alt="Flacon bleu Écume Claire" loading="lazy" decoding="async">
             <span class="tag">Nouveau</span>
           </div>
           <div class="product-info">
-            <div><h3>Écume Claire</h3><p>Citron vert · menthe · cannelle douce</p><div class="product-rating">EAU DE PARFUM <span>50 ml</span></div></div>
+            <div><h3>Écume Claire</h3><p>Citron vert · menthe · cannelle douce</p><div class="product-rating">EAU DE PARFUM <span>50 ml</span></div><div class="photo-credit">Photo : Shack · <a href="https://commons.wikimedia.org/wiki/File:Bvlgari_AQVA.jpg">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></div></div>
             <span class="product-price">45€</span>
           </div>
         </article>
         <article class="product">
           <div class="product-image">
-            <svg viewBox="0 0 360 310" role="img" aria-label="Flacon de parfum turquoise Cannelle Marine" xmlns="http://www.w3.org/2000/svg">
-              <defs>
-                <linearGradient id="glass-c" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fff" stop-opacity=".96"/><stop offset=".48" stop-color="#c5f1f5" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity=".88"/></linearGradient>
-                <linearGradient id="water-c" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#72d8df"/><stop offset="1" stop-color="#218dab"/></linearGradient>
-                <linearGradient id="cap-c" x1="0" x2="1"><stop stop-color="#183f57"/><stop offset=".5" stop-color="#306a82"/><stop offset="1" stop-color="#16394f"/></linearGradient>
-              </defs>
-              <circle cx="180" cy="147" r="115" fill="#dceff6"/><path d="M37 225c53-24 98-18 143-2s92 17 143-8v95H37z" fill="#c8e8f1"/>
-              <ellipse cx="180" cy="274" rx="76" ry="12" fill="#93cbd5" opacity=".34"/>
-              <rect x="162" y="52" width="36" height="27" rx="4" fill="url(#cap-c)"/><rect x="169" y="44" width="22" height="10" rx="3" fill="#214d65"/>
-              <path d="M143 78h74v23c0 10 24 20 24 42v92c0 13-10 23-23 23h-76c-13 0-23-10-23-23v-92c0-22 24-32 24-42z" fill="url(#glass-c)" stroke="#fff" stroke-width="3"/>
-              <path d="M124 159h112v76c0 10-8 18-18 18h-76c-10 0-18-8-18-18z" fill="url(#water-c)" opacity=".87"/>
-              <path d="M136 94h8v124h-8z" fill="#fff" opacity=".55"/>
-              <rect x="133" y="169" width="94" height="54" rx="2" fill="#faffff" opacity=".95"/>
-              <text x="180" y="190" text-anchor="middle" fill="#143d55" font-family="Georgia,serif" font-size="12" letter-spacing="2">MAREA</text><text x="180" y="207" text-anchor="middle" fill="#258da2" font-family="Arial,sans-serif" font-size="7" letter-spacing="1.5">CANNELLE MARINE</text>
-              <path d="M270 151c12-19 25-18 31-4-10 16-22 20-31 4zm-8 11c-2-20 8-27 21-20-2 17-11 24-21 20zm-3-7c-19-9-18-22-4-29 16 10 20 22 4 29z" fill="#54b8aa" opacity=".7"/>
-            </svg>
+            <img src="images/cannelle-marine.jpg" alt="Flacon bleu marine Cannelle Marine" loading="lazy" decoding="async">
             <span class="tag">Coup de cœur</span>
           </div>
           <div class="product-info">
-            <div><h3>Cannelle Marine</h3><p>Cannelle · citron · menthe fraîche</p><div class="product-rating">EAU DE PARFUM <span>50 ml</span></div></div>
+            <div><h3>Cannelle Marine</h3><p>Cannelle · citron · menthe fraîche</p><div class="product-rating">EAU DE PARFUM <span>50 ml</span></div><div class="photo-credit">Photo : shakko · <a href="https://commons.wikimedia.org/wiki/File:Guerlain_-_Lanterne_Bleue_(1935).jpg">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></div></div>
             <span class="product-price">52€</span>
           </div>
         </article>
